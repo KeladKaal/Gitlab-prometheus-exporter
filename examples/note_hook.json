@@ -1,0 +1,9 @@
+{
+  "object_kind": "note",
+  "merge_request": {
+    "id": 101
+  },
+  "project": {
+    "path_with_namespace": "acme/backend"
+  }
+}

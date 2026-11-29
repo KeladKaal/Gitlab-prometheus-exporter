@@ -1,0 +1,7 @@
+port: 8000
+imageTag: gitlab-prometheus-exporter:latest
+deployment:
+  replicaCount: 1
+namespace: default
+ingress:
+  host: gitlab-exporter.example.com

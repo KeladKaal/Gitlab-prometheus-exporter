@@ -1,0 +1,11 @@
+{
+  "object_kind": "merge_request",
+  "object_attributes": {
+    "id": 101,
+    "target_branch": "main",
+    "state": "opened"
+  },
+  "project": {
+    "path_with_namespace": "acme/backend"
+  }
+}

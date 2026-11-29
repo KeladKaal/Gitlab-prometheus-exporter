@@ -1,0 +1,4 @@
+apiVersion: v2
+name: gitlab-exporter
+version: 0.1.0
+description: gitlab-exporter

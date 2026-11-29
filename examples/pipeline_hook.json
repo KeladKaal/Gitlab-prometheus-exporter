@@ -1,0 +1,12 @@
+{
+  "object_kind": "pipeline",
+  "object_attributes": {
+    "id": 555,
+    "ref": "main",
+    "status": "running",
+    "source": "push"
+  },
+  "project": {
+    "path_with_namespace": "acme/backend"
+  }
+}

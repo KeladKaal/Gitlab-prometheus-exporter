@@ -1,0 +1,11 @@
+{
+  "object_kind": "build",
+  "ref": "main",
+  "build_name": "unit-tests",
+  "build_status": "success",
+  "build_stage": "test",
+  "build_duration": 42.7,
+  "project": {
+    "path_with_namespace": "acme/backend"
+  }
+}

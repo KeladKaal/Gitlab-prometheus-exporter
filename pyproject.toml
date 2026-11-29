@@ -1,0 +1,38 @@
+[project]
+name = "gitlab-prom-exporter"
+version = "0.1.0"
+description = "Export metrics from GitLab webhook events to Prometheus"
+readme = "README.md"
+requires-python = ">=3.13"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+keywords = ["gitlab", "prometheus", "exporter", "metrics", "webhook"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Monitoring",
+]
+dependencies = [
+    "fastapi (>=0.115.6,<0.116.0)",
+    "pydantic (>=2.10.5,<3.0.0)",
+    "prometheus-client (>=0.21.1,<0.22.0)",
+    "uvicorn (>=0.34.0,<0.35.0)"
+]
+
+[project.urls]
+Homepage = "https://github.com/KeladKaal/Gitlab-prometheus-exporter"
+Repository = "https://github.com/KeladKaal/Gitlab-prometheus-exporter"
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.9.1"
+mypy = "^1.14.1"
+
+[tool.ruff.lint]
+select = ['E', 'F', 'I' , 'W', 'UP']
